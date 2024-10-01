@@ -14,5 +14,5 @@ Además, Pocket Gymbro cuenta con un **módulo de recuperación** especializado 
 
 - [2. Revisión autocrítica](https://github.com/Jacoroch/PocketGymbro-Project/wiki/2.-Revisi%C3%B3n-autocr%C3%ADtica)
 - [3. Inversión de dependencias](https://github.com/Jacoroch/PocketGymbro-Project/wiki/3.-Inversi%C3%B3n-de-dependencias)
-- [4.]
-- [5.]
+- [4. Aplicación patrón de diseño Python](https://github.com/Jacoroch/PocketGymbro-Project/wiki/4.-Aplicaci%C3%B3n-patr%C3%B3n-de-dise%C3%B1o-Python)
+- [5. Aplicación patrón de diseño Python](https://github.com/Jacoroch/PocketGymbro-Project/wiki/5.-Aplicaci%C3%B3n-patr%C3%B3n-de-dise%C3%B1o-Python)

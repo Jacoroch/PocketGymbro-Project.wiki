@@ -1,6 +1,8 @@
 # Pocket GymBro
 
-**UrbanHub** es una innovadora plataforma de ecommerce enfocada en la venta de sneakers, fragancias y hoodies de marcas prestigiosas como Nike, Adidas, Chanel, H&M, entre otras. La plataforma ofrece una experiencia de compra en línea fluida, permitiendo a los usuarios explorar productos, agregarlos al carrito y completar el proceso de compra con facilidad. UrbanHub combina una presentación visual atractiva con una experiencia de usuario impecable, posicionándose como un referente en el sector de la moda y el lujo online.
+**Pocket Gymbro** es una plataforma web diseñada para ofrecer rutinas y dietas personalizadas, adaptadas a los objetivos específicos de cada usuario. Ya sea que el objetivo sea ganar masa muscular, aumentar de peso, bajar de peso o reducir grasa, la plataforma utiliza inteligencia artificial para generar planes personalizados basados en las necesidades del usuario. Las dietas también están alineadas con su nivel de actividad física y los objetivos establecidos, brindando recomendaciones nutricionales que complementan el plan de entrenamiento.
+
+Además, Pocket Gymbro cuenta con un **módulo de recuperación** especializado para usuarios con lesiones. Este módulo ajusta las rutinas de ejercicio según las capacidades y limitaciones del usuario, asegurando que no pierdan el progreso alcanzado mientras promueven la recuperación segura de sus lesiones. De esta manera, Pocket Gymbro proporciona un enfoque integral, adaptándose a las condiciones físicas del usuario y ayudando a alcanzar sus metas de manera efectiva y segura.
 
 ## Integrantes del Equipo
 

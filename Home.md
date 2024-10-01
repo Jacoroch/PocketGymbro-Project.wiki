@@ -10,6 +10,7 @@
 
 ## Secciones
 
-- [Entregable](https://github.com/Jacoroch/Proyecto1TIS/wiki/Entregable)
-- [Guía de estilo de programación](https://github.com/Jacoroch/Proyecto1TIS/wiki/Guia-estilo-de-programación)
-- [Reglas de programación](https://github.com/Jacoroch/Proyecto1TIS/wiki/Reglas-de-Programación)
+- [2. Revisión autocrítica](https://github.com/Jacoroch/PocketGymbro-Project/wiki/2.-Revisi%C3%B3n-autocr%C3%ADtica)
+- [3. Inversión de dependencias](https://github.com/Jacoroch/PocketGymbro-Project/wiki/3.-Inversi%C3%B3n-de-dependencias)
+- [4.]
+- [5.]
